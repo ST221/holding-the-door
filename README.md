@@ -6,7 +6,7 @@
 
 An excuse for being late, from someone with good manners:
 
-> Sorry I'm late, I held the door for a guy who turned out to be winning a marathon.
+> Sorry I'm late, I held the door for one marathon runner, and 29,999 more said thank you.
 
 ## Run
 

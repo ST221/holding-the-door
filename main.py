@@ -1,7 +1,7 @@
 """Writes one excuse for being late to entry.txt.
 
-A small courtesy with no polite way out. Nothing explains the delay until the
-last word, and everyone still running through the door is left unsaid.
+A small courtesy with no polite way out. One held door, then a number big
+enough to explain the whole morning, and a thank-you that never ends.
 """
 
 import os
@@ -10,10 +10,10 @@ from pathlib import Path
 MAX_CHARS = 200
 
 EXCUSE = (
-    "Sorry I'm late, I held the door for a guy who turned out to be "
-    "winning a marathon."
+    "Sorry I'm late, I held the door for one marathon runner, "
+    "and 29,999 more said thank you."
 )
-PUNCHLINE = "marathon."
+PUNCHLINE = "thank you."
 
 
 def problems(line: str) -> list[str]:
